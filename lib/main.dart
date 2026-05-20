@@ -30,7 +30,7 @@ class TeladDesign extends StatelessWidget {
 
   void responder() {
     perguntaSelecionada++;
-    print('Pergunta Respondida. Nova posição: $perguntaSelecionada');
+    print('Pergunta respondida. Nova posição: $perguntaSelecionada');
   }
 
   @override
